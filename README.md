@@ -1,6 +1,6 @@
 # Flight Line
 
-A flight game with 17 aircraft and 35 missions. It runs in the browser and is free to play.
+A flight game with 18 aircraft and 37 missions. It runs in the browser and is free to play.
 
 **Play it: https://inboundgaming.github.io/flight-line/**
 
