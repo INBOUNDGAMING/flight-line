@@ -1,5 +1,5 @@
 // Keeps a full copy of the game on the device so it opens with no internet. BUILD is filled in by package/build.mjs.
-const BUILD = '0df47664ab7f', NAME = 'flightline-' + BUILD, REST = ['manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
+const BUILD = 'e670d7290d33', NAME = 'flightline-' + BUILD, REST = ['manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 addEventListener('install', (e) => e.waitUntil((async () => {
   const c = await caches.open(NAME), page = await fetch('./', { cache: 'reload' });
   if (!page.ok || !(await page.clone().text()).includes(`content="${BUILD}"`)) throw new Error('page and worker are from different versions, try again next time');
